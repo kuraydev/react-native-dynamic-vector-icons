@@ -1,6 +1,6 @@
 {
   "name": "react-native-dynamic-vector-icons",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Wrapper of react-native-vector-icons to use dynamic types.",
   "keywords": [
     "react-native-dynamic-vector-icons",
@@ -20,11 +20,27 @@
   "homepage": "https://www.freakycoder.com",
   "bugs": "https://github.com/WrathChaos/react-native-dynamic-vector-icons/issues",
   "main": "./build/dist/Icon.js",
+  "types": "./build/dist/Icon.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/dist/Icon.d.ts",
+      "default": "./build/dist/Icon.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
   "repository": "git@github.com:WrathChaos/react-native-dynamic-vector-icons.git",
   "author": "Kuray (FreakyCoder) <kurayogun@gmail.com>",
   "license": "MIT",
-  "dependencies": {
-    "react-native-vector-icons": ">= 6.x.x"
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.64.0",
+    "react-native-vector-icons": ">=6.0.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.3.0",
